@@ -1,0 +1,74 @@
+/* ==========================================================================
+   SAMA SAGNSÉ — "Boutique de tissus"
+   Variables CSS officielles & Fondations Typographiques
+   ========================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Palette identitaire stricte */
+  --color-ebony: #1C1A19;          /* Primaire : Noir Ébène */
+  --color-satin-gold: #C69C4E;     /* Secondaire : Or Satiné */
+  --color-terracotta: #9E4B3B;     /* Tertiaire : Terracotta Velours */
+
+  /* Fonds & Surfaces */
+  --color-bg-linen: #FAF9F6;       /* Fond principal : Lin Pur / Blanc Cassé */
+  --color-surface: #FFFFFF;        /* Surface : Blanc Pur */
+
+  /* Textes secondaires & Bordures */
+  --color-text-taupe: #6E6862;     /* Gris Taupe */
+  --color-border-sand: #E5E0D8;    /* Sable */
+
+  /* Statuts métier (Commandes, Paiements, Stock) */
+  --color-status-success: #2E6F4E; /* Succès / Payé / Livré */
+  --color-status-warning: #D9822B; /* En cours / Préparation */
+  --color-status-danger: #A62C2B;  /* Annulé / Rupture */
+
+  /* Rayons & Iconographie */
+  --radius-card: 10px;
+  --icon-stroke-width: 1.5px;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-bg-linen);
+    color: var(--color-ebony);
+    font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: "Playfair Display", Georgia, serif;
+    color: var(--color-ebony);
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer components {
+  /* Carte produit épurée 10px neutre pour fidélité couleur des tissus */
+  .ss-product-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border-sand);
+    border-radius: var(--radius-card);
+    overflow: hidden;
+    transition: box-shadow 200ms ease, transform 200ms ease;
+  }
+
+  .ss-product-card:hover {
+    box-shadow: 0 10px 24px -6px rgba(28, 26, 25, 0.09);
+    transform: translateY(-2px);
+  }
+
+  /* Affichage tabulaire des montants en FCFA */
+  .ss-price-fcfa {
+    font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    color: var(--color-ebony);
+  }
+}

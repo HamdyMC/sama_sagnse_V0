@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Sama Sagnsé — L'Entrelacs S">
+  <title>Sama Sagnsé — Option 08 L'Entrelacs S</title>
+  <!-- Ruban 1 : Terracotta Velours (#9E4B3B) -->
+  <path
+    d="M78 24C61 16 36 22 36 41C36 58 76 61 76 80C76 96 53 103 36 95"
+    stroke="#9E4B3B"
+    stroke-width="8.5"
+    stroke-linecap="round"
+  />
+  <!-- Ruban 2 entrelacé : Or Satiné (#C69C4E) -->
+  <path
+    d="M84 29C67 21 44 28 44 46C44 63 84 66 84 84C84 100 60 106 43 98"
+    stroke="#C69C4E"
+    stroke-width="8.5"
+    stroke-linecap="round"
+  />
+  <!-- Point de croisement supérieur (effet d'entrelacs du ruban Terracotta par-dessus l'Or) -->
+  <path
+    d="M42 48C48 55 62 59 69 65"
+    stroke="#9E4B3B"
+    stroke-width="8.5"
+    stroke-linecap="round"
+  />
+</svg>

@@ -1,0 +1,32 @@
+name: sama_sagnse_mobile
+description: "Application mobile e-commerce Sama Sagnsé — Boutique de tissus au Sénégal (Android & iOS)."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^8.4.0
+  geolocator: ^14.2.0
+  http: ^1.2.2
+  image_picker: ^1.2.4
+  latlong2: ^0.10.1
+  video_player: ^2.14.1
+
+dependency_overrides:
+  path_provider_android: 2.2.15
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo-mark.png
+    - assets/images/logo-sama-sagnse.png
+    - assets/images/fabrics/
+    - assets/data/initial_db.json
